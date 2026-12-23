@@ -53,7 +53,7 @@ border-radius:22px;padding:14px 34px;line-height:1.25}}
 <div class="ring" style="width:700px;height:700px;right:-300px;bottom:-200px"></div>
 <div class="top"><div class="logo"><img src="data:image/png;base64,{logo}"></div>
 <div class="show">{e(show)}</div></div>
-<div class="ep"><span>एपिसोड {e(epnum)}</span></div>
+<div class="ep"><span>{e("एपिसोड " + epnum if epnum else ep)}</span></div>
 <div class="title" id="t">{e(title)}</div>
 <div class="sub"><span>{e(sub)}</span></div>
 <div class="foot">हर दिन शाम 7:30 · Dalmoney Capital</div>
