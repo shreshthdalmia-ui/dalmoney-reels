@@ -42,21 +42,23 @@ page = f"""<!DOCTYPE html><html><head><meta charset="utf-8"><style>
 body{{width:1080px;height:1350px;font-family:'Poppins',sans-serif;color:#fff;overflow:hidden;position:relative;
 background:radial-gradient(110% 80% at 50% 20%,{c2} 0%,{c1} 70%)}}
 svg{{position:absolute;left:0;top:0}}
-.hi{{position:absolute;top:{690 if m=='star' else 470}px;left:60px;right:60px;text-align:center;font-size:118px;font-weight:800;line-height:1.1;
+.hi{{position:absolute;top:{660 if m=='star' else 440}px;left:60px;right:60px;text-align:center;font-size:118px;font-weight:800;line-height:1.1;
 text-shadow:0 6px 0 rgba(0,0,0,.2)}}
-.en{{position:absolute;top:{830 if m=='star' else 640}px;left:0;right:0;text-align:center;font-size:54px;font-weight:600;color:{'#FFD54A'}}}
-.line{{position:absolute;top:{920 if m=='star' else 740}px;left:110px;right:110px;text-align:center;font-size:40px;font-weight:500;opacity:.95;line-height:1.35}}
+.en{{position:absolute;top:{800 if m=='star' else 610}px;left:0;right:0;text-align:center;font-size:54px;font-weight:600;color:{'#FFD54A'}}}
+.line{{position:absolute;top:{885 if m=='star' else 705}px;left:110px;right:110px;text-align:center;font-size:40px;font-weight:500;opacity:.95;line-height:1.35}}
 .foot{{position:absolute;bottom:0;left:0;right:0;background:#fff;color:#283891;padding:26px 40px 30px;display:flex;align-items:center;gap:28px}}
 .foot img{{height:92px}}
 .foot div{{font-size:30px;font-weight:600;line-height:1.35}}
-.foot small{{display:block;font-size:25px;font-weight:500;color:#3a4060}}
+.foot small{{display:block;font-size:24px;font-weight:500;color:#3a4060}}
+.foot .nm{{display:block;font-size:30px;font-weight:800;color:#F1592A;letter-spacing:.5px}}
+.foot .ph{{display:block;font-size:30px;font-weight:700;color:#283891}}
 </style></head><body>
 <svg width="1080" height="1350">{art}</svg>
 <div class="hi">{e(g['hi'])}</div>
 <div class="en">{e(g['en'])}</div>
 <div class="line">{e(g.get('line',''))}</div>
 <div class="foot"><img src="data:image/png;base64,{logo}"><div>Dalmoney Capital परिवार की ओर से शुभकामनाएँ
-<small>www.dalmoneycapital.com · 73196 41076 · Bhagalpur</small></div></div>
+<b class="nm">ABHISHEK DALMIA | SHRESHTH DALMIA</b><b class="ph">📞 94310 90292 | 73196 41076</b><small>www.dalmoneycapital.com · Bhagalpur</small></div></div>
 </body></html>"""
 
 tmp = os.path.abspath(out) + ".html"
