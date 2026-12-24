@@ -10,3 +10,4 @@
 | 2026-12-24 | Global investing: US stocks through our partner platform; GIFT City funds (owner's tie-ups) – no company names in content; verify LRS limits, eligibility and minimums before posting | Planned – Sunday संडे स्पेशल |
 | 2026-12-24 | Story 15 min after every post and reel | Done – "story after every post" scheduled task (daily 2:20 PM) |
 | 2026-12-24 | Owner plans a video clone of himself later – reels to carry the AI label | Later |
+| 2026-12-24 | Investor-safety series: fake tips, fraud links, OTP/password sharing, fake "guaranteed return" schemes, KYC scams – how to stay safe; "call us first" | Planned – Monday पाठशाला / Sunday |
