@@ -5,9 +5,15 @@
 | 2026-12-23 | Intro reels: trailer of the 7 shows + "हम कौन हैं" (services) | Done – Thu 24 & Sat 26 Dec, 12:30 PM |
 | 2026-12-23 | Health waiting periods: 30-day initial, 2-year list (cataract, hernia, stone, piles, cyst, tumour, uterus, prostate, ligament, veins, spinal, ENT, Parkinson's/Alzheimer's, joint/knee replacement – varies by plan), IRDAI max 36 months | Special reel – Sun 27 Dec, 12:30 PM |
 | 2026-12-23 | Greetings always carry ABHISHEK DALMIA \| SHRESHTH DALMIA and 94310 90292 \| 73196 41076 | Built into tools/make_greeting.py |
-| 2026-12-23 | Follow-up: one short reel per common 2-year disease (e.g. "मोतियाबिंद का ऑपरेशन – पॉलिसी में कब से कवर?") | Planned – Thursdays after Ep 7 |
+| 2026-12-23 | Follow-up: one short reel per common 2-year disease (e.g. "मोतियाबिंद का ऑपरेशन – पॉलिसी में कब से कवर?") | Planned – Thursdays after the waiting-period episode (Ep 8, 11 Feb) |
 | 2026-12-24 | SIP example reels with numbers (e.g. "₹5,000/month for 15 years") – always labelled "illustration at an assumed rate (8% p.a.), not guaranteed" + MF warning + ARN; no fund names | Planned – Monday पाठशाला + Sunday |
 | 2026-12-24 | Global investing: US stocks through our partner platform; GIFT City funds (owner's tie-ups) – no company names in content; verify LRS limits, eligibility and minimums before posting | Planned – Sunday संडे स्पेशल |
-| 2026-12-24 | Story 15 min after every post and reel | Done – "story after every post" scheduled task (daily 2:20 PM) |
+| 2026-12-24 | Story 15 min after every post and reel | Done – "story after every reel" task (daily 2:20 PM); greetings are reels now, so they get it too |
 | 2026-12-24 | Owner plans a video clone of himself later – reels to carry the AI label | Later |
 | 2026-12-24 | Investor-safety series: fake tips, fraud links, OTP/password sharing, fake "guaranteed return" schemes, KYC scams – how to stay safe; "call us first" | Planned – Monday पाठशाला / Sunday |
+| 2026-12-25 | Greetings as animated reels with music instead of still pictures | Done – from New Year 2027 (Christmas 2026 stayed a picture) |
+| 2026-12-25 | Festival-specific animations (tricolour, Holi colours, diyas…) | Planned – before Republic Day 26 Jan |
+| 2026-12-25 | Health & term: disclose EVERYTHING – BP, sugar, thyroid, surgeries, medicines, smoking, alcohol, gutka/khaini/pan masala – even if there is a medical test; premium may rise or policy may be refused, but no claim fight later | Health reel Ep 3 (Thu 7 Jan) + Story same day; term reel Ep 7 (Wed 10 Feb) + Story; line in every Wed/Thu reel caption |
+| 2026-12-25 | New illness after the policy (e.g. sugar): keep prescription/reports; e-mail the insurer with the prescription so there is a dated record (good habit; a must before the policy is issued, when raising cover, porting or buying new) | Term reel Ep 8 (Wed 17 Feb) |
+| 2026-12-25 | Free health check-up: see if the policy has it and use it every year (a bonus, not the main reason to pick a plan) | Health reel Ep 10 (Thu 25 Feb) + Story Thu 18 Feb |
+| 2026-12-25 | Mutual funds: always check & update the nominee – SEBI 29 May 2026 circular: up to 3 nominees per folio from 1 Sep 2026 (old "10" rule replaced) | MF reel Ep 6 (Mon 1 Feb) + Story Mon 18 Jan; line in every Monday reel caption |
