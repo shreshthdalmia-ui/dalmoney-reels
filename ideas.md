@@ -17,3 +17,7 @@
 | 2026-12-25 | New illness after the policy (e.g. sugar): keep prescription/reports; e-mail the insurer with the prescription so there is a dated record (good habit; a must before the policy is issued, when raising cover, porting or buying new) | Term reel Ep 8 (Wed 17 Feb) |
 | 2026-12-25 | Free health check-up: see if the policy has it and use it every year (a bonus, not the main reason to pick a plan) | Health reel Ep 10 (Thu 25 Feb) + Story Thu 18 Feb |
 | 2026-12-25 | Mutual funds: always check & update the nominee – SEBI 29 May 2026 circular: up to 3 nominees per folio from 1 Sep 2026 (old "10" rule replaced) | MF reel Ep 6 (Mon 1 Feb) + Story Mon 18 Jan; line in every Monday reel caption |
+| 2026-12-25 | Claim rejected? Free route: written complaint to insurer → after 30 days / unhappy → IRDAI Bima Bharosa + Insurance Ombudsman (free, up to ₹50 lakh, within 1 year; bigger term claims → consumer commission). We help prepare papers; never promise "claim never rejected" | Term reel Ep 14 (Wed 31 Mar); health reel Ep 15 (Thu 1 Apr) |
+| 2026-12-25 | Waiting periods: first 30 days accidents only; 2-year list is common practice (not an IRDAI rule – IRDAI caps any waiting at 36 months); PED usually 3 years | Health reel Ep 8 (Thu 11 Feb) |
+| 2026-12-25 | BP / sugar / cholesterol add-on: extra premium → covered from day 31 (some plans; premium paid every year; listed conditions only; must declare) | Health reel Ep 9 (Thu 18 Feb) |
+| 2026-12-25 | Standing rule from owner: note every idea he gives and fit it into the plan in the best way | Ongoing |
