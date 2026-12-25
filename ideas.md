@@ -28,3 +28,6 @@
 | 2026-12-25 | FINAL SELF-CHECK before every video: facts, names order, numbers, teaser match | Added to daily reel task |
 | 2026-12-25 | Every plan or content change is also updated in the content calendar sheet | Standing rule |
 | 2026-12-25 | Weekly performance + trend review every Sunday (Metricool analytics + public trends, 3 ideas) | Added to weekly pack task |
+| 2026-12-25 | Reviews at every level: weekly, monthly, quarterly, half-yearly, yearly - content, page growth (Instagram, YouTube Shorts, Google), what people like, what's new, ideas to try; rows in the sheet's Reviews tab; screenshot requests when a number is missing | Added to weekly pack task |
+| 2026-12-25 | Local growth: Bhagalpur City location tag on every reel, #Bhagalpur in every caption, Bhagalpur + Bihar in YouTube tags; Bhagalpur first, then nearby districts, Bihar, national | Added to daily reel task; 25 + 26 Dec reels tagged by hand |
+| 2026-12-25 | To test later (reviews decide): Instagram trial reels (shown to non-followers first); small paid boost of a proven reel targeted at Bhagalpur (needs owner's OK - spends money; check Meta's financial-ads rules first) | Idea |
