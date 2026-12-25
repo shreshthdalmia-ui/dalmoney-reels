@@ -21,3 +21,10 @@
 | 2026-12-25 | Waiting periods: first 30 days accidents only; 2-year list is common practice (not an IRDAI rule – IRDAI caps any waiting at 36 months); PED usually 3 years | Health reel Ep 8 (Thu 11 Feb) |
 | 2026-12-25 | BP / sugar / cholesterol add-on: extra premium → covered from day 31 (some plans; premium paid every year; listed conditions only; must declare) | Health reel Ep 9 (Thu 18 Feb) |
 | 2026-12-25 | Standing rule from owner: note every idea he gives and fit it into the plan in the best way | Ongoing |
+
+| 2026-12-25 | MISTAKE LOGGED: 31 Dec health episode repeated 24 Dec. Full audit found 4 more overlaps (Car ep2, Term ep2, Health ep8 vs 27 Dec special, Sunday ep11 vs Wednesday) - all fixed | Owner caught it; fixed same day |
+| 2026-12-25 | NO REPEATS rule: every reel is checked against all earlier episodes, other shows and special reels before it is made | Added to daily reel task |
+| 2026-12-25 | SCROLL-STOPPING rule: fresh, authentic hook every day; hook style rotates; thumbnail and caption openings never reuse the last 7 days | Added to daily reel task |
+| 2026-12-25 | FINAL SELF-CHECK before every video: facts, names order, numbers, teaser match | Added to daily reel task |
+| 2026-12-25 | Every plan or content change is also updated in the content calendar sheet | Standing rule |
+| 2026-12-25 | Weekly performance + trend review every Sunday (Metricool analytics + public trends, 3 ideas) | Added to weekly pack task |
