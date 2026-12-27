@@ -223,19 +223,61 @@ def check_repeats(history, spec, caption, topic, skip, fails, warns):
                 warns.append(f"REPEAT teaching text partly like {tag} ({jac:.0%})")
 
 
+def selftest(history_path):
+    """Weekly system check: a copy of a published reel must FAIL (repeat), a reel without research must FAIL,
+    and a new reel with proper research must PASS."""
+    import tempfile
+    hist = [h for h in load_history(history_path, []) if h.get("lines")]
+    if not hist:
+        print("CONTENT SELFTEST: BROKEN - no reel with lines in the history"); return 1
+    d = tempfile.mkdtemp()
+    def w(name, obj):
+        path = os.path.join(d, name)
+        open(path, "w", encoding="utf-8").write(obj if isinstance(obj, str) else json.dumps(obj, ensure_ascii=False))
+        return path
+    today = today_ist().isoformat()
+    cap = w("cap.txt", "selftest caption\n#DalmoneyCapital #Bhagalpur")
+    good_r = w("r.json", {"topic": "selftest", "checked": today, "queries": ["q1", "q2"],
+                          "facts": [{"claim": "IRDAI caps any waiting period at 36 months", "sources":
+                                     ["https://irdai.gov.in/x", "https://policyholder.gov.in/y"]}]})
+    copy = w("copy.json", {"lines": [{"tts": t, "caps": [t]} for t in hist[0]["lines"]]})
+    new = w("new.json", {"lines": [{"tts": t, "caps": [t]} for t in [
+        "सेल्फ टेस्ट का अनोखा हुक वाक्य, जो पहले कभी नहीं आया?", "36 महीने से ज़्यादा कोई वेटिंग पीरियड नहीं, यह जाँच की पंक्ति है।",
+        "बिल्कुल नई सीखने वाली बात, किसी पुराने रील से अलग।", "ऑफ़र लाइन।", "टीज़र लाइन।"]]})
+    def run_check(spec, research):
+        cmd = [sys.executable, os.path.abspath(__file__), "check", spec, "--history", history_path, "--caption", cap, "--topic", "selftest"]
+        if research:
+            cmd += ["--research", research]
+        import subprocess
+        r = subprocess.run(cmd, capture_output=True, text=True)
+        if not r.stdout.startswith("CONTENT CHECK:"):
+            return "crash: " + (r.stderr.strip().splitlines() or ["?"])[-1]   # a crash is never a pass or a fail
+        return r.returncode
+    results = {"copy of a published reel FAILs": run_check(copy, good_r) == 1,
+               "reel without research FAILs": run_check(new, None) == 1,
+               "new reel with research PASSes": run_check(new, good_r) == 0}
+    ok = all(results.values())
+    print("CONTENT SELFTEST: " + ("OK" if ok else "BROKEN"))
+    for k, v in results.items():
+        print(("  ok: " if v else "  BROKEN: ") + k)
+    return 0 if ok else 1
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("mode", choices=["check", "add"])
-    ap.add_argument("spec")
+    ap.add_argument("mode", choices=["check", "add", "selftest"])
+    ap.add_argument("spec", nargs="?", default="")
     ap.add_argument("--research")
     ap.add_argument("--history", required=True)
-    ap.add_argument("--caption", required=True)
+    ap.add_argument("--caption", default="")
     ap.add_argument("--topic", default="")
     ap.add_argument("--date", default="")
     ap.add_argument("--skip-date", action="append", default=[])
     ap.add_argument("--show", default="")
     ap.add_argument("--episode", default="")
     a = ap.parse_args()
+    if a.mode == "selftest":
+        sys.exit(selftest(a.history))
     spec = json.load(open(a.spec, encoding="utf-8"))
     caption = open(a.caption, encoding="utf-8").read()
     if a.mode == "add":
