@@ -3,13 +3,17 @@
 
 Usage:
   python3 prepost_audit.py VIDEO.mp4 --kind mf|service --caption caption.txt \
-      [--comment first_comment.txt] [--title "YouTube title"] [--json audit.json]
+      [--comment first_comment.txt] [--title "YouTube title"] [--json audit.json] \
+      [--spec spec.json --research research.json --history reels/history.jsonl --topic "<topic>" \
+       [--date YYYY-MM-DD] [--skip-date YYYY-MM-DD]]
 
 Prints "AUDIT: PASS" or "AUDIT: FAIL" with every reason, exit code 0 / 1.
 Parts:
   A. AUDIO  - tools/audio_check.py (dead air, late start, stutter, sync, loudness)
   B. VIDEO  - 1080x1920, 15-90 s, no black stretches
   C. TEXT   - brand rules on the caption / first comment / YouTube title
+  D. CONTENT - (with --spec) tools/content_check.py: researched facts with sources for every number,
+               and no repeat of an earlier reel (topic, hook, teaching lines)
 """
 import argparse
 import json
@@ -123,6 +127,12 @@ def main():
     ap.add_argument("--comment", default=None)
     ap.add_argument("--title", default="")
     ap.add_argument("--json", default=None)
+    ap.add_argument("--spec", default=None)
+    ap.add_argument("--research", default=None)
+    ap.add_argument("--history", default=None)
+    ap.add_argument("--topic", default="")
+    ap.add_argument("--date", default="")
+    ap.add_argument("--skip-date", action="append", default=[])
     a = ap.parse_args()
 
     fails, warns = [], []
@@ -140,6 +150,23 @@ def main():
     dur = video_checks(a.video, fails, warns)
     # C. text
     text_checks(a.kind, caption, comment, a.title, fails, warns)
+    # D. content: research + no repeats
+    if a.spec:
+        cmd = [sys.executable, os.path.join(HERE, "content_check.py"), "check", a.spec,
+               "--history", a.history or os.path.join(HERE, "..", "reels", "history.jsonl"),
+               "--caption", a.caption, "--topic", a.topic]
+        if a.research:
+            cmd += ["--research", a.research]
+        if a.date:
+            cmd += ["--date", a.date]
+        for d in a.skip_date:
+            cmd += ["--skip-date", d]
+        r = run(cmd)
+        cl = [l.strip() for l in r.stdout.splitlines() if l.strip()]
+        if r.returncode != 0:
+            fails += ["CONTENT " + l[len("FAIL: "):] for l in cl if l.startswith("FAIL:")] or \
+                     ["CONTENT check could not run: " + (r.stderr.strip().splitlines() or ["?"])[-1]]
+        warns += ["CONTENT " + l[len("warn: "):] for l in cl if l.startswith("warn:")]
 
     status = "FAIL" if fails else "PASS"
     print(f"AUDIT: {status}  ({os.path.basename(a.video)}, {dur:.1f}s, kind {a.kind})")
