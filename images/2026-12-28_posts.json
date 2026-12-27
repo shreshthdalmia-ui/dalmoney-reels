@@ -1,0 +1,121 @@
+[
+ {
+  "id": "sip-start",
+  "date": "2026-12-28",
+  "type": "mf",
+  "service": "Mutual Funds",
+  "kicker": "MUTUAL FUNDS · SIP SET-UP",
+  "l1": "New year habit?",
+  "l2": "Start your SIP",
+  "hindi": "नए साल में SIP की आदत डालिए",
+  "body": "We set up your SIP step by step – KYC check, nominee details and online SIP registration – so a fixed amount is invested every month. Regular plans, reviewed yearly.",
+  "source": "Nominees: SEBI circular of 29 May 2026, in force from 1 Sep 2026",
+  "tips": [
+   "KYC check – keep PAN and Aadhaar handy",
+   "Up to 3 nominees per folio, with % shares",
+   "Call / WhatsApp 73196 41076"
+  ]
+ },
+ {
+  "id": "child-retire-plan",
+  "date": "2026-12-29",
+  "type": "service",
+  "service": "Savings Plans",
+  "kicker": "LIFE INSURANCE · SAVINGS PLANS",
+  "l1": "Their college.",
+  "l2": "Your retirement.",
+  "hindi": "बच्चे की पढ़ाई और आपका रिटायरमेंट – आज सोचिए",
+  "body": "Plan your child's education and your own retirement with a life insurance savings plan. Ask us for a benefit illustration at your age. We compare plans from many insurers and show you the options – you choose.",
+  "source": "",
+  "tips": [
+   "Tell us your age and the year you need the money",
+   "Guaranteed vs non-guaranteed parts, made clear",
+   "Call / WhatsApp 73196 41076"
+  ]
+ },
+ {
+  "id": "term-family-shield",
+  "date": "2026-12-30",
+  "type": "service",
+  "service": "Term Insurance",
+  "kicker": "TERM INSURANCE · FAMILY FIRST",
+  "l1": "If you're not here,",
+  "l2": "who pays the bills?",
+  "hindi": "आप न रहें, तब भी घर का खर्च चलता रहे",
+  "body": "A term plan pays your family the cover amount if something happens to you during the policy term. We compare plans from many insurers and show you the options – you choose.",
+  "source": "",
+  "tips": [
+   "We show cover and term options for your age",
+   "Declare tobacco, alcohol, BP, sugar – so no claim is stopped for hidden facts",
+   "Call / WhatsApp 73196 41076"
+  ]
+ },
+ {
+  "id": "health-compare",
+  "date": "2026-12-31",
+  "type": "service",
+  "service": "Health Insurance",
+  "kicker": "HEALTH INSURANCE · BHAGALPUR",
+  "l1": "Which health plan?",
+  "l2": "Don't guess.",
+  "hindi": "हेल्थ प्लान की उलझन? हम compare करके दिखाएँगे",
+  "body": "Not sure where to buy health cover? We compare plans from many insurers and show you the options – you choose. We go through cover, waiting periods, room-rent limits and hospitals with you.",
+  "source": "",
+  "tips": [
+   "Share your full health history – thyroid, surgeries, medicines",
+   "Claim time? We help you with the claim papers",
+   "Call / WhatsApp 73196 41076"
+  ]
+ },
+ {
+  "id": "car-renewal",
+  "date": "2027-01-01",
+  "type": "service",
+  "service": "Motor Insurance",
+  "kicker": "CAR INSURANCE · RENEWAL",
+  "l1": "When does your",
+  "l2": "car cover end?",
+  "hindi": "आपकी गाड़ी का बीमा कब तक है? आज ही देखिए",
+  "body": "Third-party cover is compulsory by law for every vehicle used in a public place. Renew before it lapses. We compare plans from many insurers and show you the options – you choose.",
+  "source": "Motor Vehicles Act, 1988 – Section 146",
+  "tips": [
+   "Keep your RC and current policy copy ready",
+   "Ask about own-damage cover and add-ons",
+   "Call / WhatsApp 73196 41076"
+  ]
+ },
+ {
+  "id": "itr-docs-folder",
+  "date": "2027-01-02",
+  "type": "service",
+  "service": "ITR Filing",
+  "kicker": "INCOME TAX RETURN · ITR HELP",
+  "l1": "One folder now,",
+  "l2": "easy ITR later.",
+  "hindi": "ITR के काग़ज़ अभी से एक फ़ोल्डर में रखिए",
+  "body": "Keep your tax papers in one place as they come: salary TDS certificate, bank interest, rent receipts and investment or insurance proofs. When it is time to file, we help you file your ITR.",
+  "source": "",
+  "tips": [
+   "Check your AIS on the income-tax e-filing portal",
+   "Save bank statements and interest certificates",
+   "Call / WhatsApp 73196 41076"
+  ]
+ },
+ {
+  "id": "sif-know-first",
+  "date": "2027-01-03",
+  "type": "mf",
+  "service": "SIF",
+  "kicker": "SIF · SPECIALISED INVESTMENT FUND",
+  "l1": "Heard about SIF?",
+  "l2": "Know the risks first",
+  "hindi": "SIF में लगाने से पहले पूरी बात समझिए",
+  "body": "SEBI-regulated, offered by mutual funds, with wider strategies and higher risk. Minimum ₹10 lakh per PAN across a SIF's strategies (accredited investors exempt).",
+  "source": "SEBI investor FAQ on SIF, Sep 2026",
+  "tips": [
+   "Each strategy and its risk band, in plain words",
+   "Your risk profile is checked first",
+   "Call / WhatsApp 73196 41076"
+  ]
+ }
+]
