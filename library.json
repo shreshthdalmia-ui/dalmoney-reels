@@ -1,0 +1,30 @@
+{
+ "_note": "Settings for the reels & Stories library page (gh-pages branch). hide = old or broken versions not to show; titles / thumbs / dates override what the page works out from file names.",
+ "hide": [
+  "reels/2026-12-24.mp4",
+  "reels/2026-12-25.mp4",
+  "reels/2026-12-25_v2.mp4",
+  "reels/intro_about-us.mp4",
+  "reels/intro_about-us_v2.mp4",
+  "reels/2026-12-27_waiting-period.mp4",
+  "images/2026-12-26_holidays-2027_story.png"
+ ],
+ "titles": {
+  "reels/intro_trailer.mp4": "Trailer – हर दिन शाम 7:30, सात शो",
+  "reels/2026-12-27_waiting-period_v2.mp4": "पॉलिसी ली, क्लेम कब? हेल्थ इंश्योरेंस वेटिंग पीरियड",
+  "reels/2026-12-29_car-insurance-ep1_v3.mp4": "गाड़ी का बीमा · एपिसोड 1: गाड़ी का इंश्योरेंस क्यों ज़रूरी",
+  "reels/2026-12-30_ek-jagah-saare-kaam_v3.mp4": "एक जगह, सारे काम – Dalmoney Capital",
+  "greetings/2026-12-25_christmas_story.mp4": "Merry Christmas",
+  "greetings/2027-01-01_new-year_story.mp4": "Happy New Year 2027",
+  "images/2026-12-26_holidays-2027_story_v2.png": "Stock market holidays 2027"
+ },
+ "thumbs": {
+  "reels/2026-12-29_car-insurance-ep1_v3.mp4": "reels/2026-12-25_thumb.jpg",
+  "reels/2026-12-30_ek-jagah-saare-kaam_v3.mp4": "reels/intro_about-us_thumb.jpg",
+  "greetings/2026-12-25_christmas_story.mp4": "greetings/2026-12-25_christmas_v2.jpg"
+ },
+ "dates": {
+  "reels/intro_trailer.mp4": "2026-12-24",
+  "reels/2026-12-26.mp4": "2026-12-28"
+ }
+}
