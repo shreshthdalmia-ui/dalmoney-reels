@@ -45,3 +45,44 @@ for f, old, new in V:
 s = open(os.path.join(eng, "make_video.py"), encoding="utf-8").read()
 assert "ok_gap = gap <= 0.6" in s and "and ok_len and ok_gap:" in s, "voice-take patch missing"
 print("voice-take patch: takes with gaps over 0.6 s are rejected")
+
+# Memory patch (27 Dec 2026): the workspace allows 6 GB; loading the voice model leaves ~1 GB of
+# freed-but-held memory, and a runaway take (no stop, up to 40 s of babble) spikes memory further -
+# together they went over 6 GB and the run was killed. Now: memory is trimmed after loading and after
+# every take, the voice reference is prepared once (not on every take), and a take is capped at a
+# length well above any valid line (a capped take fails the checks and the next take is tried).
+M = [
+ ("make_video.py",
+  "    tts = ChatterboxMultilingualTTS.from_pretrained(device='cpu')\n"
+  "    asr = WhisperModel('small', device='cpu', compute_type='int8')\n",
+  "    import gc, ctypes\n"
+  "    _libc = ctypes.CDLL('libc.so.6')\n"
+  "    def _trim(): gc.collect(); _libc.malloc_trim(0)\n"
+  "    tts = ChatterboxMultilingualTTS.from_pretrained(device='cpu'); _trim()   # frees ~1 GB left from loading\n"
+  "    asr = WhisperModel('small', device='cpu', compute_type='int8'); _trim()\n"
+  "    tts.prepare_conditionals(REF, exaggeration=0.5); _trim()   # voice reference prepared once\n"
+  "    _t3inf = tts.t3.inference; _cap = {'n': 1000}\n"
+  "    def _capped(*a, **kw):\n"
+  "        kw['max_new_tokens'] = min(kw.get('max_new_tokens', 1000), _cap['n']); return _t3inf(*a, **kw)\n"
+  "    tts.t3.inference = _capped   # a runaway take stops early instead of using GBs of memory\n"),
+ ("make_video.py",
+  "            wav = tts.generate(ln['tts'], language_id='hi', audio_prompt_path=REF,\n"
+  "                               exaggeration=0.5, cfg_weight=0.5, temperature=temp)\n"
+  "            ta.save(raw, wav, tts.sr)\n",
+  "            _cap['n'] = int(5 * len(ln['tts'].replace(' ', ''))) + 100   # ~25 tokens/s; valid lines are far shorter\n"
+  "            wav = tts.generate(ln['tts'], language_id='hi',\n"
+  "                               exaggeration=0.5, cfg_weight=0.5, temperature=temp)\n"
+  "            ta.save(raw, wav, tts.sr); del wav; _trim()\n"),
+ ("make_video.py",
+  "    r = subprocess.run([sys.executable, os.path.abspath(__file__), sys.argv[1], OUT, '--voice-only'])\n",
+  "    r = subprocess.run([sys.executable, os.path.abspath(__file__), sys.argv[1], OUT, '--voice-only'],\n"
+  "                       env=dict(os.environ, MALLOC_ARENA_MAX='2'))   # less memory fragmentation\n"),
+]
+for f, old, new in M:
+    p = os.path.join(eng, f); s = open(p, encoding="utf-8").read()
+    if new in s: continue
+    assert s.count(old) == 1, f"{f}: expected 1 match, found {s.count(old)}"
+    open(p, "w", encoding="utf-8").write(s.replace(old, new))
+s = open(os.path.join(eng, "make_video.py"), encoding="utf-8").read()
+assert "_trim()   # frees ~1 GB" in s and "del wav; _trim()" in s and "MALLOC_ARENA_MAX='2'" in s, "memory patch missing"
+print("memory patch: voice stage trimmed to stay under the 6 GB limit")
