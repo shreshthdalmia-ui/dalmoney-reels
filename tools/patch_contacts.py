@@ -39,7 +39,7 @@ V = [
 ]
 for f, old, new in V:
     p = os.path.join(eng, f); s = open(p, encoding="utf-8").read()
-    if new in s: continue
+    if new in s or new.splitlines()[-1] in s: continue   # already applied (later patches may add lines inside)
     assert s.count(old) == 1, f"{f}: expected 1 match, found {s.count(old)}"
     open(p, "w", encoding="utf-8").write(s.replace(old, new))
 s = open(os.path.join(eng, "make_video.py"), encoding="utf-8").read()
@@ -86,3 +86,30 @@ for f, old, new in M:
 s = open(os.path.join(eng, "make_video.py"), encoding="utf-8").read()
 assert "_trim()   # frees ~1 GB" in s and "del wav; _trim()" in s and "MALLOC_ARENA_MAX='2'" in s, "memory patch missing"
 print("memory patch: voice stage trimmed to stay under the 6 GB limit")
+
+# Speech-detector patch (27 Dec 2026): a take can be loud enough for the loudness check yet be noise or
+# babble, not speech (the audit found 4.2 s of it in a test reel). Each take is now checked with the SAME
+# speech detector the pre-post audit uses: any stretch over 0.6 s without speech inside the line, or a take
+# that starts more than 0.5 s before its speech, is rejected and the next take is tried.
+S = [
+ ("make_video.py",
+  "            gap = max([d for _, d in pauses(x)] or [0])   # dead air inside the line (a muted garbled part)\n",
+  "            gap = max([d for _, d in pauses(x)] or [0])   # dead air inside the line (a muted garbled part)\n"
+  "            from faster_whisper.vad import get_speech_timestamps, VadOptions\n"
+  "            _x16 = np.interp(np.arange(0, len(x), SR / 16000), np.arange(len(x)), x).astype(np.float32)\n"
+  "            _ts = get_speech_timestamps(_x16, VadOptions(threshold=0.5, min_silence_duration_ms=250, speech_pad_ms=60))\n"
+  "            if not _ts:\n"
+  "                gap = 99.0\n"
+  "            else:\n"
+  "                _holes = [(_ts[k+1]['start'] - _ts[k]['end']) / 16000 for k in range(len(_ts) - 1)]\n"
+  "                _lead = _ts[0]['start'] / 16000; _tail = (len(_x16) - _ts[-1]['end']) / 16000\n"
+  "                gap = max([gap] + _holes + ([_lead + 0.1] if _lead > 0.5 else []) + ([_tail] if _tail > 0.8 else []))   # same detector as the audit\n"),
+]
+for f, old, new in S:
+    p = os.path.join(eng, f); s = open(p, encoding="utf-8").read()
+    if new in s: continue
+    assert s.count(old) == 1, f"{f}: expected 1 match, found {s.count(old)}"
+    open(p, "w", encoding="utf-8").write(s.replace(old, new))
+s = open(os.path.join(eng, "make_video.py"), encoding="utf-8").read()
+assert "# same detector as the audit" in s, "speech-detector patch missing"
+print("speech-detector patch: takes with noise instead of speech are rejected")
