@@ -41,8 +41,13 @@ Checked 28 Dec 2026:
   before the policy starts (IRDAI).
 - Common PEDs: high BP (hypertension), sugar (diabetes), thyroid, cholesterol (lipid disorder), asthma / COPD,
   heart disease, kidney disease, arthritis / joint problems, obesity, PCOD.
-- Waiting: maximum 36 months (IRDAI cap). Some plans have shorter waits; some plans / add-ons cover BP, sugar,
-  asthma and cholesterol after 30–90 days.
+- Waiting: maximum 36 months (IRDAI cap). Some plans have shorter waits.
+- Owner's tip (28 Dec 2026): a client who already has BP / sugar should consider the add-on (or plan) that covers them
+  from day 1 – checked: chronic-care / instant-cover add-ons cut the PED wait for listed conditions (usually type-2
+  diabetes, hypertension, cholesterol, asthma; some also COPD, obesity, coronary artery disease) to 0 or 30 days (one
+  plan 90 days); some standalone plans cover diabetes / hypertension from day 1. Always say: extra premium for the
+  whole policy life, listed illnesses only (thyroid, kidney etc. still wait), the condition must be declared, worth it
+  only for people who have these conditions. Never name insurers in posts.
 - Declare every PED honestly in the proposal form (BP, sugar, medicines, past surgery). Concealment can lead to
   claim dispute, rejection or cancellation of the policy.
 - Moratorium: after 60 continuous months of cover (including portability / migration) no policy or claim can be
