@@ -59,3 +59,41 @@ https://www.sbigeneral.in/blog/health-insurance/health-articles/health-insurance
 https://www.nivabupa.com/health-insurance-articles/disclose-pre-existing-diseases-to-insurer.html ·
 https://www.manipalcigna.com/blog/health-insurance-for-pre-existing-medical-conditions-in-india ·
 https://www.tataaig.com/knowledge-center/health-insurance/health-insurance-portability-in-india-all-you-need-to-know
+
+---------------------------------------------------------------------------------------------------
+## claims – Life insurance claims (early and later) and claim basics
+
+Owner (28 Dec 2026): claims are the MAIN theme – early claims, later claims, complications, IRDAI rules, how to make
+claims easy; also "what to disclose" sessions and an offer to check people's existing policies. Owner's own note
+(26 Dec 2026): "What if your family discovers your term insurance policy 5 years after your death?" – base for
+late-discovered-policy content. Full guide (owner's private doc): "Life insurance claims guide – early and later claims".
+
+Checked 28 Dec 2026:
+- Section 45, Insurance Act 1938: no life policy can be called in question on ANY ground after 3 years from the latest
+  of issue, risk start, revival or rider. Within 3 years only for fraud or a misstated / hidden MATERIAL fact, with
+  written reasons; for non-fraud misstatement the premiums are refunded; for fraud (insured dead) the family must
+  disprove it. Age misstatement is corrected, not a ground to reject.
+- Early claim = death within 3 years → investigation and extra documents (medical attendant certificate, treatment
+  records, employer certificate with leave records; some insurers: ITRs, bank statements, other policies).
+- IRDAI Master Circular on Protection of Policyholders' Interests (5 Sep 2024): death claim settled within 15 days of
+  intimation (no investigation) / 45 days (with investigation); delay → interest at bank rate + 2% from intimation,
+  paid suo-moto; no claim rejected or closed only for delayed intimation or want of documents; surrender in 7 days;
+  maturity on due date; 30-day free-look; insurer gives a copy of the filled proposal form with the policy.
+- Grace period: 15 days monthly, 30 days other modes; death in grace → paid minus the due premium; after grace a term
+  policy lapses. Revival (non-linked, generally within 5 years) restarts the Section 45 3-year clock and the 12-month
+  suicide clause. (Suicide clause: first 12 months – non-linked plans pay at least 80% of premiums paid or the
+  surrender value, whichever is higher. Handle this topic gently or leave it out of reels.)
+- Nominee: spouse, children or parents named as nominees are beneficially entitled (Section 39(7)); other nominees
+  receive for the legal heirs. MWP Act policy: money for wife / children named in it.
+- Escalation (free): insurer's grievance officer → IRDAI Bima Bharosa (no reply in 30 days or unhappy) → Insurance
+  Ombudsman within 1 year of rejection, claims up to ₹50 lakh → consumer commission / court.
+- Unclaimed money: insurers list unclaimed amounts of ₹1,000+ on their websites (Bima Bharosa links them); after 10
+  years → Senior Citizens' Welfare Fund, still claimable for 25 years after transfer.
+- Never promise a claim will be paid; the insurer decides. Current posts offer claim HELP for health insurance only –
+  life-claim help in posts only after the owner confirms.
+Sources: https://campaign.iciciprulife.com/public/pdf/Section_45_Incontestability.pdf ·
+https://www.advocatekhoj.com/library/bareacts/insurance/39.php · https://cioins.co.in/Procedure/Index ·
+https://www.gicouncil.in/news-media/gic-in-the-news/how-irdai-s-new-master-circular-help-life-health-insurance-policyholders/ ·
+https://www.businesstoday.in/personal-finance/insurance/story/insurance-policy-irdai-issues-guidelines-on-holders-protection-rights-for-life-health-plans-check-details-444666-2024-09-05 ·
+https://www.personalfn.com/dwl/Insurance/know-your-rights-as-an-insurance-policyholder ·
+https://www.business-standard.com/amp/finance/personal-finance/keep-records-communicate-dealing-with-unclaimed-insurance-policies-124030701018_1.html
