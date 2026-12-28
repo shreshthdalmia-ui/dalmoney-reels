@@ -54,3 +54,7 @@
 - I told the owner Zoho Social had "no Claude connector, YouTube not listed". Both wrong:
   Zoho Social connects to Claude through Zoho MCP (free, custom connector), and the Standard plan includes YouTube (the 6-channel list I used was the FREE plan).
 - Rule from now: before any vendor comparison or money advice, check each vendor's OWN site/help pages for (1) Claude/MCP support, (2) every channel we use, (3) video/reel/Story/Short support through the API, (4) current price. Never rely on third-party summaries or on the Claude connector directory alone.
+
+## 28 Dec 2026 – MISTAKE (mine): poster made without checking the owner's own PDF
+- Made the 2-year waiting-period poster from web lists only. The owner had shared "2 Year Waiting Diseases" PDF on 23 Dec (14 items incl. cyst, tumour, ligament, spinal, Parkinson & Alzheimer, joint replacement). Five were missing.
+- Rule from now: before making ANY client material on a topic, first search the owner's uploads and earlier files for that topic (ls uploads, pdftotext/grep), use them as the base list, then verify each item on the web and mark anything that differs.
