@@ -89,6 +89,16 @@ Checked 28 Dec 2026:
   Ombudsman within 1 year of rejection, claims up to ₹50 lakh → consumer commission / court.
 - Unclaimed money: insurers list unclaimed amounts of ₹1,000+ on their websites (Bima Bharosa links them); after 10
   years → Senior Citizens' Welfare Fund, still claimable for 25 years after transfer.
+- BIG COVERS (₹1 crore, 2.5 crore, 5 crore+), owner's question 28 Dec 2026: same law and 15/45-day timelines, but
+  (a) at sale insurers link cover to income (roughly 10–25× by age, insurer-specific; IRDAI sets no fixed multiple),
+  ask for ITR / Form 16 / bank statements and medicals; ultra-high covers go to reinsurers case by case;
+  (b) early claims get field investigation – hospitals, doctors, employer + leave records, ITRs 3 yrs, bank statements
+  2 yrs, other policies and their claims; inflated income, altered documents and hidden other policies are the big
+  rejection reasons; insurers share fraud data through the Insurance Information Bureau (IRDAI fraud framework from
+  1 Apr 2026); (c) after 3 years nothing can be questioned, but the death itself must be genuine (fake certificate,
+  death before issue, non-existent / alive life assured = no valid claim); (d) Ombudsman awards only up to ₹50 lakh –
+  bigger claims go to consumer commissions, whose level depends on the PREMIUM paid (district ≤ ₹50 lakh, state
+  ₹50 lakh–₹2 crore, national > ₹2 crore), so most term cases start at the district commission.
 - Never promise a claim will be paid; the insurer decides. Current posts offer claim HELP for health insurance only –
   life-claim help in posts only after the owner confirms.
 Sources: https://campaign.iciciprulife.com/public/pdf/Section_45_Incontestability.pdf ·
