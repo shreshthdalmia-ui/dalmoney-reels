@@ -178,6 +178,36 @@ def check_research(path, topic, spec, caption, fails, warns, today):
         fails.append(f"RESEARCH number '{shown}' is in the reel or caption but in no researched fact - verify it and add the fact with its links, or remove it")
 
 
+REFS_JSON = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "refs", "owner_refs.json")
+
+
+def check_owner_refs(path, topic, spec, caption, fails, warns, refs_path=REFS_JSON):
+    """Owner's rule (28 Dec 2026): a reel on a topic in refs/owner_refs.md must start from the owner's material.
+    research.json must list the section in "owner_refs" (written only after reading that section)."""
+    if not os.path.exists(refs_path):
+        warns.append("OWNER-REF refs/owner_refs.json not found - cannot check the owner's reference topics")
+        return
+    refs = json.load(open(refs_path, encoding="utf-8"))
+    text = "\n".join([topic] + spoken_lines(spec) + [screen_text(spec), caption_body(caption)])
+    try:
+        acked = set(json.load(open(path, encoding="utf-8")).get("owner_refs", [])) if path and os.path.exists(path) else set()
+    except Exception:
+        acked = set()
+    for sec in refs.get("sections", []):
+        hit = None
+        for k in sec.get("keywords", []):
+            if k.isascii():
+                if re.search(r"(?<![A-Za-z])" + re.escape(k) + r"(?![A-Za-z])", text, re.I if len(k) > 3 else 0):
+                    hit = k; break
+            elif k in text:
+                hit = k; break
+        if hit and sec["id"] not in acked:
+            fails.append(f"OWNER-REF the reel touches the owner's reference topic '{sec['title']}' (word: {hit}) - "
+                         f"read reels-repo/{refs.get('file', 'refs/owner_refs.md')} section '{sec['id']}' first: the owner's "
+                         f"list is the base (never drop or contradict an item; anything not confirmed officially is said as "
+                         f"'कुछ पॉलिसियों में'), fix the reel if needed, then add \"owner_refs\": [\"{sec['id']}\"] to research.json")
+
+
 def load_history(path, fails):
     if not path or not os.path.exists(path):
         fails.append("REPEAT history file missing (reels/history.jsonl) - cannot check repeats")
@@ -225,7 +255,7 @@ def check_repeats(history, spec, caption, topic, skip, fails, warns):
 
 def selftest(history_path):
     """Weekly system check: a copy of a published reel must FAIL (repeat), a reel without research must FAIL,
-    and a new reel with proper research must PASS."""
+    a waiting-period reel that skipped the owner's reference file must FAIL, and a new reel with proper research must PASS."""
     import tempfile
     hist = [h for h in load_history(history_path, []) if h.get("lines")]
     if not hist:
@@ -239,7 +269,10 @@ def selftest(history_path):
     cap = w("cap.txt", "selftest caption\n#DalmoneyCapital #Bhagalpur")
     good_r = w("r.json", {"topic": "selftest", "checked": today, "queries": ["q1", "q2"],
                           "facts": [{"claim": "IRDAI caps any waiting period at 36 months", "sources":
-                                     ["https://irdai.gov.in/x", "https://policyholder.gov.in/y"]}]})
+                                     ["https://irdai.gov.in/x", "https://policyholder.gov.in/y"]}], "owner_refs": ["health-waiting"]})
+    noref_r = w("r2.json", {"topic": "selftest", "checked": today, "queries": ["q1", "q2"],
+                            "facts": [{"claim": "IRDAI caps any waiting period at 36 months", "sources":
+                                       ["https://irdai.gov.in/x", "https://policyholder.gov.in/y"]}]})
     copy = w("copy.json", {"lines": [{"tts": t, "caps": [t]} for t in hist[0]["lines"]]})
     new = w("new.json", {"lines": [{"tts": t, "caps": [t]} for t in [
         "सेल्फ टेस्ट का अनोखा हुक वाक्य, जो पहले कभी नहीं आया?", "36 महीने से ज़्यादा कोई वेटिंग पीरियड नहीं, यह जाँच की पंक्ति है।",
@@ -255,6 +288,7 @@ def selftest(history_path):
         return r.returncode
     results = {"copy of a published reel FAILs": run_check(copy, good_r) == 1,
                "reel without research FAILs": run_check(new, None) == 1,
+               "waiting-period reel without the owner's reference FAILs": run_check(new, noref_r) == 1,
                "new reel with research PASSes": run_check(new, good_r) == 0}
     ok = all(results.values())
     print("CONTENT SELFTEST: " + ("OK" if ok else "BROKEN"))
@@ -291,6 +325,7 @@ def main():
         return
     fails, warns = [], []
     check_research(a.research, a.topic, spec, caption, fails, warns, today_ist())
+    check_owner_refs(a.research, a.topic, spec, caption, fails, warns)
     check_repeats(load_history(a.history, fails), spec, caption, a.topic, set(a.skip_date) | ({a.date} if a.date else set()), fails, warns)
     print("CONTENT CHECK: " + ("FAIL" if fails else "PASS"))
     for x in fails:
