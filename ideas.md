@@ -55,6 +55,7 @@
 | 2026-12-28 | Owner: "what to disclose in the policy" sessions (proposal form honesty, BP/sugar/medicines/surgery) | Plan: disclosure series |
 | 2026-12-28 | Owner: invite people to bring their EXISTING policies for a check – disclosures, nominee, what is mentioned or missing (CTA: "अपनी पुरानी पॉलिसी चेक करवाएँ") | Plan: CTA on claims/disclosure reels |
 | 2026-12-28 | Owner: tell people to use their policy's free health check-up every time – keeps a dated record of their health. Caveat to keep in content: it does not cover or "clear" an illness that existed before the policy; honest disclosure at the proposal is what protects the claim; keep your own copy of reports | Plan: tip in health reels (verify wording when used) |
+| 2026-12-29 | Owner: topical post on the Dec 2026 bank cyber incidents + what investors should do to keep accounts safe (fact-checked 29 Dec: 11 incidents 13–27 Dec confirmed; most BoM money reported restored; RBI advisories 20/22 Dec; new RBI rule from 1 Jan 2027 – report within 5 calendar days for zero liability, compensation up to ₹25,000 for small frauds; .bank.in sites, 1600xx bank calls, SEBI trading-account freeze). No bank names/logos in the reel – generic 'कई बैंकों में' | Plan: reel + Story when posting resumes (Metricool limit) |
 
 ## 28 Dec 2026 – MISTAKE (mine): tool comparison written from half-checked sources
 - I told the owner Zoho Social had "no Claude connector, YouTube not listed". Both wrong:
